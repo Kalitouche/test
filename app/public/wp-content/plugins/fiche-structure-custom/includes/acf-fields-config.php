@@ -6,11 +6,11 @@ $drag_fields = [
         'Les enfants',
         'Les adolescents et jeunes adultes',
         'Les adultes',
-        'Les retraités',
-        'Les familles',
         'Les personnes en situations de handicaps',
         'Les personnes en (ré)insertion professionnelle',
+        'Les retraités',
         '--- Globalement ---',
+        'Les familles',
         'Le grand public',
         'Les professionnels et entrepreneurs'
 
