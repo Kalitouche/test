@@ -1,0 +1,71 @@
+<?php return array(
+    'root' => array(
+        'name' => 'ayecode-connect/ayecode-connect',
+        'pretty_version' => 'dev-master',
+        'version' => 'dev-master',
+        'reference' => '48b612d96f3b63e4738eafc3911c4041e9e46486',
+        'type' => 'project',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => true,
+    ),
+    'versions' => array(
+        'ayecode-connect/ayecode-connect' => array(
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => '48b612d96f3b63e4738eafc3911c4041e9e46486',
+            'type' => 'project',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'ayecode/wp-ayecode-ui' => array(
+            'pretty_version' => '0.2.40',
+            'version' => '0.2.40.0',
+            'reference' => '028a50c61263a5942949512184d1a4b2f3d37067',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../ayecode/wp-ayecode-ui',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'ayecode/wp-font-awesome-settings' => array(
+            'pretty_version' => '1.1.10',
+            'version' => '1.1.10.0',
+            'reference' => '19c97500928f43f020baadb7d5c5477b0ebd9184',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../ayecode/wp-font-awesome-settings',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'ayecode/wp-super-duper' => array(
+            'pretty_version' => '1.2.25',
+            'version' => '1.2.25.0',
+            'reference' => 'ed938064db6a8e6b1b8bb2c0f35b6025e9d9a1b6',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../ayecode/wp-super-duper',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'composer/installers' => array(
+            'pretty_version' => '1.x-dev',
+            'version' => '1.9999999.9999999.9999999-dev',
+            'reference' => '894a0b5c5d34c88b69b097f2aae1439730fa6836',
+            'type' => 'composer-plugin',
+            'install_path' => __DIR__ . '/./installers',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'roundcube/plugin-installer' => array(
+            'dev_requirement' => false,
+            'replaced' => array(
+                0 => '*',
+            ),
+        ),
+        'shama/baton' => array(
+            'dev_requirement' => false,
+            'replaced' => array(
+                0 => '*',
+            ),
+        ),
+    ),
+);
