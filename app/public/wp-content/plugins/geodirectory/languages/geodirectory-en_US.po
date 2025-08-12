@@ -3,9 +3,9 @@ msgstr ""
 "Project-Id-Version: GeoDirectory 2.8.127\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-07 15:13+0530\n"
-"PO-Revision-Date: 2025-08-07 15:13+0530\n"
+"PO-Revision-Date: 2025-08-12 09:49+0000\n"
 "Last-Translator: \n"
-"Language-Team: AyeCode Ltd <contact@ayecode.io>\n"
+"Language-Team: English (United States)\n"
 "Language: en_US\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,14 +17,15 @@ msgstr ""
 "gettext_noop\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Loco https://localise.biz/\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: vendor/ayecode/wp-ayecode-ui/assets\n"
 "X-Poedit-SearchPathExcluded-1: vendor/ayecode/wp-ayecode-ui/assets-v5\n"
 "X-Poedit-SearchPathExcluded-2: vendor/composer\n"
-"X-Poedit-SearchPathExcluded-3: vendor/ayecode/wp-font-awesome-settings/"
-"assets\n"
+"X-Poedit-SearchPathExcluded-3: vendor/ayecode/wp-font-awesome-"
+"settings/assets\n"
 "X-Poedit-SearchPathExcluded-4: assets\n"
+"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.2.27"
 
 #: geodirectory.php:207
 msgid ""
@@ -287,8 +288,8 @@ msgstr ""
 #: includes/custom-fields/input-functions-aui.php:1596
 #: includes/custom-fields/input-functions.php:1280 language.php:91
 msgid ""
-"Please enter latitude for google map perfection. eg. : "
-"<b>39.955823048131286</b>"
+"Please enter latitude for google map perfection. eg. : <b>39."
+"955823048131286</b>"
 msgstr ""
 
 #: includes/abstracts/abstract-geodir-rest-posts-controller.php:917
@@ -303,8 +304,8 @@ msgstr ""
 #: includes/custom-fields/input-functions-aui.php:1627
 #: includes/custom-fields/input-functions.php:1297 language.php:92
 msgid ""
-"Please enter longitude for google map perfection. eg. : "
-"<b>-75.14408111572266</b>"
+"Please enter longitude for google map perfection. eg. : <b>-75."
+"14408111572266</b>"
 msgstr ""
 
 #: includes/abstracts/abstract-geodir-rest-posts-controller.php:929
@@ -1830,10 +1831,10 @@ msgstr ""
 #, php-format
 msgid ""
 "If you find a bug within GeoDirectory core you can create a ticket via <a "
-"href=\"%1$s\">Github issues</a>. Ensure you read the <a "
-"href=\"%2$s\">contribution guide</a> prior to submitting your report. To "
-"help us solve your issue, please be as descriptive as possible and include "
-"your <a href=\"%3$s\">system status report</a>."
+"href=\"%1$s\">Github issues</a>. Ensure you read the <a href=\"%2$s\">"
+"contribution guide</a> prior to submitting your report. To help us solve "
+"your issue, please be as descriptive as possible and include your <a "
+"href=\"%3$s\">system status report</a>."
 msgstr ""
 
 #: includes/admin/class-geodir-admin-help.php:65
@@ -2867,8 +2868,8 @@ msgstr ""
 #: includes/admin/class-geodir-admin-setup-wizard.php:435
 msgid ""
 "This quick setup wizard will help you <b>configure your directory</b>. It's "
-"<b>completely optional</b> and shouldn't take longer than <b>five minutes<b/"
-">."
+"<b>completely optional</b> and shouldn't take longer than <b>five minutes<b/>"
+"."
 msgstr ""
 
 #: includes/admin/class-geodir-admin-setup-wizard.php:438
@@ -4253,7 +4254,8 @@ msgid "Hourly Price"
 msgstr ""
 
 #: includes/admin/dummy-data/freelancer.php:781
-msgid "Enter the hourly price in $ (no currency symbol). Example : 40\n"
+msgid ""
+"Enter the hourly price in $ (no currency symbol). Example : 40\n"
 msgstr ""
 
 #: includes/admin/dummy-data/freelancer.php:789
@@ -4865,8 +4867,8 @@ msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-cpt-cf-extras.php:828
 msgid ""
-"Select if you want to show `set default map` options in address section. "
-"( Satellite Map, Hybrid Map, Terrain Map)"
+"Select if you want to show `set default map` options in address section. ( "
+"Satellite Map, Hybrid Map, Terrain Map)"
 msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-cpt-cf-extras.php:837
@@ -5112,8 +5114,8 @@ msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-cpt-cf.php:522
 msgid ""
-"Adds a business hours input. This can display when the listing is open/"
-"closed/"
+"Adds a business hours input. This can display when the listing is "
+"open/closed/"
 msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-cpt-cf.php:553
@@ -5236,8 +5238,8 @@ msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-cpt-cf.php:951
 msgid ""
-"Adds a select input to be able to set the furnishing status of a property "
-"ie: Unfurnished, Furnished"
+"Adds a select input to be able to set the furnishing status of a property ie:"
+" Unfurnished, Furnished"
 msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-cpt-cf.php:963
@@ -6302,8 +6304,8 @@ msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-design.php:333
 msgid ""
-"The main body background color of email template. Default <code>#fdfdfd</"
-"code>."
+"The main body background color of email template. Default <code>"
+"#fdfdfd</code>."
 msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-design.php:341
@@ -7111,9 +7113,9 @@ msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-general.php:1017
 msgid ""
-"(Maximum upload file size in MB, 1 MB = 1024 KB. Must be greater then "
-"0(ZERO), for ex: 2. This setting will overwrite the max upload file size "
-"limit in image/file upload & import listings for entire GeoDirectory core + "
+"(Maximum upload file size in MB, 1 MB = 1024 KB. Must be greater then 0(ZERO)"
+", for ex: 2. This setting will overwrite the max upload file size limit in "
+"image/file upload & import listings for entire GeoDirectory core + "
 "GeoDirectory plugins.)"
 msgstr ""
 
@@ -7503,22 +7505,22 @@ msgstr ""
 #: includes/admin/settings/class-geodir-settings-import-export.php:529
 #, php-format
 msgid ""
-"%s / %s item(s) could not be added due to blank/invalid address(city, "
-"region, country, latitude, longitude)."
+"%s / %s item(s) could not be added due to blank/invalid address(city, region,"
+" country, latitude, longitude)."
 msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-import-export.php:539
 #, php-format
 msgid ""
-"%s / %s item(s) could not be added due to invalid comment content / post "
-"ID / rating / user details(user id or author name, author email)."
+"%s / %s item(s) could not be added due to invalid comment content / post ID "
+"/ rating / user details(user id or author name, author email)."
 msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-import-export.php:541
 #, php-format
 msgid ""
-"%s / %s item(s) could not be added due to blank title/invalid post type/"
-"invalid characters used in data."
+"%s / %s item(s) could not be added due to blank title/invalid post "
+"type/invalid characters used in data."
 msgstr ""
 
 #: includes/admin/settings/class-geodir-settings-import-export.php:552
@@ -7657,8 +7659,8 @@ msgstr ""
 #, php-format
 msgid ""
 "The plugin <a href='https://wpeasyupdates.com/' target='_blank'>WP Easy "
-"Updates</a> is required to check for and update some installed plugins/"
-"themes, please <a href='%s'>activate</a> it now."
+"Updates</a> is required to check for and update some installed "
+"plugins/themes, please <a href='%s'>activate</a> it now."
 msgstr ""
 
 #: includes/admin/views/html-admin-page-addons.php:194
@@ -7666,9 +7668,10 @@ msgstr ""
 #, php-format
 msgid ""
 "The plugin <a href='https://wpeasyupdates.com/' target='_blank'>WP Easy "
-"Updates</a> is required to check for and update some installed plugins/"
-"themes, please <a href='%s' onclick='window.open(\"https://wpeasyupdates.com/"
-"wp-easy-updates.zip\", \"_blank\");' >download</a> and install it now."
+"Updates</a> is required to check for and update some installed "
+"plugins/themes, please <a href='%s' onclick='window.open(\"https:"
+"//wpeasyupdates.com/wp-easy-updates.zip\", \"_blank\");' >download</a> and "
+"install it now."
 msgstr ""
 
 #: includes/admin/views/html-admin-page-addons.php:197
@@ -8123,8 +8126,8 @@ msgstr ""
 
 #: includes/admin/views/html-admin-page-status-report.php:465
 msgid ""
-"Error messages can contain sensitive information about your site "
-"environment. These should be hidden from untrusted visitors."
+"Error messages can contain sensitive information about your site environment."
+" These should be hidden from untrusted visitors."
 msgstr ""
 
 #: includes/admin/views/html-admin-page-status-report.php:470
@@ -11255,8 +11258,8 @@ msgstr ""
 msgid ""
 "Dear Admin,\n"
 "\n"
-"A listing [#listing_link#] has been edited by its author "
-"[#post_author_name#].\n"
+"A listing [#listing_link#] has been edited by its author [#post_author_name#]"
+".\n"
 "\n"
 "Listing Details:\n"
 "Listing ID: [#post_id#]\n"
@@ -13420,6 +13423,7 @@ msgstr ""
 #, php-format
 msgid "Please enter listing %s"
 msgstr ""
+"\n"
 
 #: includes/custom-fields/input-functions-aui.php:1505
 #: includes/custom-fields/input-functions.php:1237
@@ -13494,7 +13498,7 @@ msgstr ""
 
 #: includes/custom-fields/input-functions-aui.php:1993
 msgid "The default category can affect the listing URL and map marker."
-msgstr ""
+msgstr "The default category can affect the listing URL and map marker"
 
 #: includes/custom-fields/input-functions-aui.php:2080
 #: includes/custom-fields/input-functions.php:1655
@@ -14943,8 +14947,8 @@ msgstr ""
 #: includes/post-types-functions.php:498
 #, php-format
 msgid ""
-"%s scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" "
-"href=\"%2$s\">Preview %s</a>"
+"%s scheduled for: <strong>%1$s</strong>. <a target=\"_blank\" href=\"%2$s\">"
+"Preview %s</a>"
 msgstr ""
 
 #: includes/post-types-functions.php:498
@@ -15258,8 +15262,8 @@ msgstr ""
 #: includes/widgets/class-geodir-widget-archive-item-section.php:207
 #, php-format
 msgid ""
-"Archive Item Section: <b>%s : %s</b> <small>(requires %s section to work)</"
-"small>"
+"Archive Item Section: <b>%s : %s</b> <small>(requires %s section to work)"
+"</small>"
 msgstr ""
 
 #: includes/widgets/class-geodir-widget-author-actions.php:34
@@ -16741,9 +16745,9 @@ msgstr ""
 msgid ""
 "Filter by current_user, current_author or ID (default = unfiltered). "
 "current_user: Filters the listings by author id of the logged in user. "
-"current_author: Filters the listings by author id of current viewing post/"
-"listing. 11: Filters the listings by author id = 11. Leave blank to show "
-"posts from all authors."
+"current_author: Filters the listings by author id of current viewing "
+"post/listing. 11: Filters the listings by author id = 11. Leave blank to "
+"show posts from all authors."
 msgstr ""
 
 #: includes/widgets/class-geodir-widget-listings.php:207
@@ -17048,8 +17052,8 @@ msgstr ""
 
 #: includes/widgets/class-geodir-widget-loop-paging.php:83
 msgid ""
-"This will add extra pagination info like `Showing listings x-y of z` before/"
-"after pagination."
+"This will add extra pagination info like `Showing listings x-y of z` "
+"before/after pagination."
 msgstr ""
 
 #: includes/widgets/class-geodir-widget-loop-paging.php:86
@@ -17576,8 +17580,8 @@ msgstr ""
 #: includes/widgets/class-geodir-widget-map.php:183
 msgid ""
 "Insert separate tags with commas to filter listings by tags. On non GD pages "
-"use css .geodir-listings or id(ex: #gd_listings-2) of the listings widget/"
-"shortcode to show markers on map."
+"use css .geodir-listings or id(ex: #gd_listings-2) of the listings "
+"widget/shortcode to show markers on map."
 msgstr ""
 
 #: includes/widgets/class-geodir-widget-map.php:194
@@ -19027,8 +19031,8 @@ msgstr ""
 msgid ""
 "Filter by current_user, current_author or ID (default = unfiltered). "
 "current_user: Filters the reviews by author id of the logged in user. "
-"current_author: Filters the reviews by author id of current viewing post/"
-"listing/profile"
+"current_author: Filters the reviews by author id of current viewing "
+"post/listing/profile"
 msgstr ""
 
 #: includes/widgets/class-geodir-widget-recent-reviews.php:170
@@ -21730,8 +21734,8 @@ msgid ""
 "1 Review <span class=\"r-title-on\">on</span> <span class=\"r-title\">&ldquo;"
 "%2$s&rdquo;</span>"
 msgid_plural ""
-"%1$s Reviews <span>on</span> <span class=\"r-title\"> &ldquo;%2$s&rdquo;</"
-"span>"
+"%1$s Reviews <span>on</span> <span class=\"r-title\"> &ldquo;%2$s&rdquo;"
+"</span>"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -21808,8 +21812,8 @@ msgstr ""
 
 #: vendor/ayecode/wp-ayecode-ui/includes/ayecode-ui-settings.php:848
 msgid ""
-"<b>Style Issue:</b> AyeCode UI has changed its default version from v4 to "
-"v5, if you notice unwanted style changes, please revert to v4 (saving the "
+"<b>Style Issue:</b> AyeCode UI has changed its default version from v4 to v5,"
+" if you notice unwanted style changes, please revert to v4 (saving the "
 "settings page will remove this notice)"
 msgstr ""
 
